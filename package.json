@@ -53,6 +53,6 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "js-yaml": "^4.3.2"
+    "js-yaml": "^4.3.3"
   }
 }
